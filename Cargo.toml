@@ -1,0 +1,8 @@
+[package]
+name = "ara270"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 270 Mulheres em Rede — apoio, carreira e segurança entre mulheres, local e privado"
+license = "MIT"
+
+[dependencies]
