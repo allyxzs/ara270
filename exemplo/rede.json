@@ -1,0 +1,94 @@
+{
+  "circulos": [
+    {
+      "nome": "Círculo Aurora",
+      "tema": "apoio mútuo",
+      "participantes": 14,
+      "encontros_mes": 4,
+      "presenca_pct": 86
+    },
+    {
+      "nome": "Mães que Estudam",
+      "tema": "estudo e filhos",
+      "participantes": 11,
+      "encontros_mes": 2,
+      "presenca_pct": 73
+    },
+    {
+      "nome": "Empreendedoras do Bairro",
+      "tema": "negócios",
+      "participantes": 19,
+      "encontros_mes": 2,
+      "presenca_pct": 64
+    },
+    {
+      "nome": "Leitura e Escrita",
+      "tema": "cultura",
+      "participantes": 8,
+      "encontros_mes": 4,
+      "presenca_pct": 52
+    }
+  ],
+  "metas_carreira": [
+    {
+      "titulo": "Terminar o curso técnico",
+      "area": "formação",
+      "progresso_pct": 72,
+      "prazo_dias": 90,
+      "proximo_passo": "entregar o projeto final"
+    },
+    {
+      "titulo": "Montar portfólio",
+      "area": "trabalho",
+      "progresso_pct": 35,
+      "prazo_dias": 21,
+      "proximo_passo": "fotografar os três melhores trabalhos"
+    },
+    {
+      "titulo": "Reserva de emergência",
+      "area": "finanças",
+      "progresso_pct": 48,
+      "prazo_dias": 180,
+      "proximo_passo": "guardar o próximo extra"
+    },
+    {
+      "titulo": "Inglês para entrevistas",
+      "area": "formação",
+      "progresso_pct": 60,
+      "prazo_dias": 60,
+      "proximo_passo": "simulado com uma parceira"
+    }
+  ],
+  "seguranca": [
+    {
+      "item": "Contato de emergência salvo e compartilhado com uma pessoa de confiança",
+      "categoria": "rede",
+      "feito": true
+    },
+    {
+      "item": "Cópias de documentos importantes guardadas fora de casa",
+      "categoria": "documentos",
+      "feito": true
+    },
+    {
+      "item": "Senhas trocadas e autenticação em duas etapas ativada",
+      "categoria": "digital",
+      "feito": false
+    },
+    {
+      "item": "Localização compartilhada só com quem eu escolhi",
+      "categoria": "digital",
+      "feito": true
+    },
+    {
+      "item": "Plano de saída combinado com uma vizinha",
+      "categoria": "rede",
+      "feito": false
+    },
+    {
+      "item": "Dinheiro de emergência acessível",
+      "categoria": "finanças",
+      "feito": true
+    }
+  ]
+}
